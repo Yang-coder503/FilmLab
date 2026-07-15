@@ -27,6 +27,9 @@
 		04ED55B12FD319200054F10A /* FilmLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FilmLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		04ED55C02FD319230054F10A /* FilmLabTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FilmLabTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		04ED55CA2FD319230054F10A /* FilmLabUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FilmLabUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		04ED55E82FD3B1E50054F10A /* Developer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Developer.swift; sourceTree = "<group>"; };
+		04ED55E92FD3B1E50054F10A /* DevelopmentRecipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevelopmentRecipe.swift; sourceTree = "<group>"; };
+		04ED55EA2FD3B1E50054F10A /* FilmStock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmStock.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +78,7 @@
 		04ED55A82FD319200054F10A = {
 			isa = PBXGroup;
 			children = (
+				04ED55EB2FD3B1E50054F10A /* Models */,
 				04ED55B32FD319200054F10A /* FilmLab */,
 				04ED55C32FD319230054F10A /* FilmLabTests */,
 				04ED55CD2FD319230054F10A /* FilmLabUITests */,
@@ -90,6 +94,16 @@
 				04ED55CA2FD319230054F10A /* FilmLabUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		04ED55EB2FD3B1E50054F10A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				04ED55E82FD3B1E50054F10A /* Developer.swift */,
+				04ED55E92FD3B1E50054F10A /* DevelopmentRecipe.swift */,
+				04ED55EA2FD3B1E50054F10A /* FilmStock.swift */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
